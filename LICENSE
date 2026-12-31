@@ -1,0 +1,9 @@
+Copyright (c) 2026 Ibrahim Zakaria Rayan. All rights reserved.
+
+The code, app design and written content in this repository may be viewed for
+learning and evaluation. Copying, redistributing or presenting them as your own
+work requires written permission from the author.
+
+The dataset (data/) is not covered by this notice. UCI Bank Marketing,
+Moro, Rita and Cortez (2014), licensed under CC BY 4.0.
+data/sample_clients.csv is a random sample of it without the duration and y columns.

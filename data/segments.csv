@@ -1,0 +1,5 @@
+segment,clients,median_age,median_balance,earlier_contacts,housing_loan,personal_loan,subscribed
+0,6537,38.0,-28.0,0.095,0.631,0.262,0.056
+1,18047,34.0,555.0,0.0,0.622,0.147,0.102
+2,12781,51.0,729.0,0.007,0.386,0.146,0.097
+3,7846,38.0,655.0,3.253,0.617,0.129,0.235
